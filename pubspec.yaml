@@ -30,7 +30,7 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^5.0.0
   # jnigen is a development tool for generating code, not a runtime dependency.
-  jnigen: ^0.17.0
+  jnigen: ^1.0.0
 
 flutter:
   plugin:
