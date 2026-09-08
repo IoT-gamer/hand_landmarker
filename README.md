@@ -40,7 +40,7 @@ Add the following dependencies to your app's `pubspec.yaml` file:
 
 ```yaml
 dependencies:  
-  hand_landmarker: ^3.0.1 # Use the latest version
+  hand_landmarker: ^3.1.0 # Use the latest version
 ```
 
 Then, run `flutter pub get`.

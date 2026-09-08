@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## **3.1.0 - 2026-09-08**
+
+### **🛠️ Maintenance & Dependencies**
+
+* **JNI & Bindings:** Bumped `jnigen` dev dependency to `^1.0.0`, `jni` to `^1.0.3`, and `jni_flutter` to `^1.0.3`. Migrated `tool/jnigen.dart` to use the modern `JniGenerator` API (`Input`, `Output`, `DartOutput`, and `AndroidSdk`) and regenerated bindings. `jnigen` now generates minimal Dart stubs for excluded Java classes, resolving `androidApplicationContext` assignment errors.
+* **Build Toolchain:** Upgraded Android Gradle Plugin (AGP) to `9.0.1`, Kotlin to `2.3.20`, and Gradle wrapper to `9.1.0`.
+* **Dependencies:** Upgraded Android MediaPipe `tasks-vision` to `1.0.0` and `camera` to `^0.12.1`.
+* **Project Configuration:** Enabled `android.builtInKotlin` in the example `gradle.properties` and excluded `build/**` and `android/**` from analysis options across the workspace. Update example `pubspec.lock` dependencies.
+
+
 ## **3.0.1 - 2026-07-05**
 
 ### **🛠️ Maintenance**
