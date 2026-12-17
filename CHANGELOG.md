@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## **3.1.1 - 2026-12-17**
+
+* **⚠️ Deprecated:** This package is discontinued in favor of Google's official [`mediapipe_vision`](https://pub.dev/packages/mediapipe_vision) plugin.
+* Added `@Deprecated` annotation to `HandLandmarkerPlugin`.
+* Updated `README.md` with migration links and an example demo (`flutter_hand_landmarker_demo`).
+
 ## **3.1.0 - 2026-09-08**
 
 ### **🛠️ Maintenance & Dependencies**

@@ -1,3 +1,7 @@
+> **⚠️ Discontinued:** This package is no longer maintained. Google developers has released the official [`mediapipe_vision`](https://pub.dev/packages/mediapipe_vision) Flutter plugin, which includes the Hand Landmarker task with cross-platform support (Android, iOS, macOS, Linux, Windows, and Web). Please migrate to `mediapipe_vision` for new and existing projects.
+>
+> For a working example using the official plugin, see [`flutter_hand_landmarker_demo`](https://github.com/IoT-gamer/flutter_hand_landmarker_demo).
+
 # **Flutter Hand Landmarker**
 
 [![pub package](https://img.shields.io/pub/v/hand_landmarker.svg)](https://pub.dev/packages/hand_landmarker)

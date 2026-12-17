@@ -28,6 +28,7 @@ class Landmark {
 enum HandLandmarkerDelegate { cpu, gpu }
 
 /// The main class for the Hand Landmarker plugin.
+@Deprecated('Use the official mediapipe_vision package instead.')
 class HandLandmarkerPlugin {
   /// The underlying JNI-generated landmarker object.
   final MyHandLandmarker _landmarker;
